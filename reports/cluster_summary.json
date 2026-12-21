@@ -1,0 +1,81 @@
+{
+  "stage2": {
+    "k": 3,
+    "evaluation": [
+      {
+        "method": "Stage 2 baseline: GRP per capita quantiles (3 groups)",
+        "silhouette": 0.2122,
+        "davies_bouldin": 1.6072,
+        "calinski_harabasz": 18.8224
+      },
+      {
+        "method": "Stage 2 K-Means (k=3)",
+        "silhouette": 0.2994,
+        "davies_bouldin": 1.2713,
+        "calinski_harabasz": 29.51
+      }
+    ],
+    "cluster_switches_per_region": {
+      "BAT": 2,
+      "CHU": 0,
+      "JAL": 0,
+      "NAR": 0,
+      "OSO": 0,
+      "TAL": 1
+    }
+  },
+  "k": 4,
+  "features": [
+    "rel_grp_pc",
+    "rel_wage",
+    "income_ratio",
+    "poverty_rate",
+    "unemployment_rate",
+    "rel_retail_pc",
+    "rel_investment_pc",
+    "grp_share_agri",
+    "grp_share_manuf",
+    "grp_share_trade",
+    "birth_rate"
+  ],
+  "names": {
+    "0": "Agrarian oblasts",
+    "1": "Capital: service metropolis",
+    "2": "Industrial (gold processing) economy",
+    "3": "Regional trade city"
+  },
+  "evaluation": [
+    {
+      "method": "Baseline: GRP per capita terciles (3 groups)",
+      "silhouette": 0.1145,
+      "davies_bouldin": 2.1891,
+      "calinski_harabasz": 24.3279
+    },
+    {
+      "method": "Baseline: GRP per capita quantiles (4 groups)",
+      "silhouette": 0.1259,
+      "davies_bouldin": 2.1231,
+      "calinski_harabasz": 21.7473
+    },
+    {
+      "method": "K-Means (k=4)",
+      "silhouette": 0.3889,
+      "davies_bouldin": 0.9403,
+      "calinski_harabasz": 42.2966
+    },
+    {
+      "method": "Ward hierarchical (k=4)",
+      "silhouette": 0.3889,
+      "davies_bouldin": 0.9403,
+      "calinski_harabasz": 42.2966
+    }
+  ],
+  "kmeans_bootstrap_ari_mean": 0.566051292337737,
+  "kmeans_bootstrap_ari_std": 0.21509340497492982,
+  "ari_kmeans_vs_ward": 1.0,
+  "ari_kmeans_vs_baseline_quantiles": 0.24173842716889074,
+  "pca_explained_variance": [
+    0.39377913921963786,
+    0.2251234544831264
+  ]
+}

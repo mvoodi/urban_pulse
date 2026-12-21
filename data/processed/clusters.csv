@@ -1,0 +1,109 @@
+region_code,region,year,cluster,cluster_name,detail_cluster
+BAT,Batken oblast,2013,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2014,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2015,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2016,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2017,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2018,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+BAT,Batken oblast,2019,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+BAT,Batken oblast,2020,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+BAT,Batken oblast,2021,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2022,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2023,0,Agrarian oblasts,"Agrarian, high poverty"
+BAT,Batken oblast,2024,0,Agrarian oblasts,"Agrarian, high poverty"
+BIS,Bishkek city,2013,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2014,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2015,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2016,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2017,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2018,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2019,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2020,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2021,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2022,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2023,1,Capital: service metropolis,Capital: service metropolis
+BIS,Bishkek city,2024,1,Capital: service metropolis,Capital: service metropolis
+CHU,Chui oblast,2013,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2014,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2015,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2016,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2017,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2018,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2019,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2020,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2021,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2022,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2023,0,Agrarian oblasts,"Agro-industrial, higher output"
+CHU,Chui oblast,2024,0,Agrarian oblasts,"Agro-industrial, higher output"
+ISS,Issyk-Kul oblast,2013,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2014,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2015,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2016,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2017,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2018,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2019,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2020,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2021,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2022,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2023,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+ISS,Issyk-Kul oblast,2024,2,Industrial (gold processing) economy,Industrial (gold processing) economy
+JAL,Jalal-Abad oblast,2013,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2014,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2015,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2016,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2017,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2018,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2019,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2020,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2021,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2022,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2023,0,Agrarian oblasts,"Agrarian, high poverty"
+JAL,Jalal-Abad oblast,2024,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2013,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2014,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2015,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2016,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2017,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2018,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2019,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2020,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2021,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2022,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2023,0,Agrarian oblasts,"Agrarian, high poverty"
+NAR,Naryn oblast,2024,0,Agrarian oblasts,"Agrarian, high poverty"
+OSC,Osh city,2013,3,Regional trade city,Regional trade city
+OSC,Osh city,2014,3,Regional trade city,Regional trade city
+OSC,Osh city,2015,3,Regional trade city,Regional trade city
+OSC,Osh city,2016,3,Regional trade city,Regional trade city
+OSC,Osh city,2017,3,Regional trade city,Regional trade city
+OSC,Osh city,2018,3,Regional trade city,Regional trade city
+OSC,Osh city,2019,3,Regional trade city,Regional trade city
+OSC,Osh city,2020,3,Regional trade city,Regional trade city
+OSC,Osh city,2021,3,Regional trade city,Regional trade city
+OSC,Osh city,2022,3,Regional trade city,Regional trade city
+OSC,Osh city,2023,3,Regional trade city,Regional trade city
+OSC,Osh city,2024,3,Regional trade city,Regional trade city
+OSO,Osh oblast,2013,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2014,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2015,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2016,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2017,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2018,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2019,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2020,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2021,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2022,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2023,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+OSO,Osh oblast,2024,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2013,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2014,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2015,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2016,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2017,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2018,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2019,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2020,0,Agrarian oblasts,"Agrarian, low output, lower poverty"
+TAL,Talas oblast,2021,0,Agrarian oblasts,"Agro-industrial, higher output"
+TAL,Talas oblast,2022,0,Agrarian oblasts,"Agro-industrial, higher output"
+TAL,Talas oblast,2023,0,Agrarian oblasts,"Agro-industrial, higher output"
+TAL,Talas oblast,2024,0,Agrarian oblasts,"Agro-industrial, higher output"

@@ -1,0 +1,5 @@
+method,silhouette,davies_bouldin,calinski_harabasz,note
+Baseline: GRP per capita terciles (3 groups),0.1145,2.1891,24.3279,higher silhouette / CH and lower DB = better separated groups
+Baseline: GRP per capita quantiles (4 groups),0.1259,2.1231,21.7473,
+K-Means (k=4),0.3889,0.9403,42.2966,
+Ward hierarchical (k=4),0.3889,0.9403,42.2966,

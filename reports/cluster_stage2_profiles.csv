@@ -1,0 +1,4 @@
+sub_cluster_name,rel_grp_pc,rel_wage,income_ratio,poverty_rate,unemployment_rate,rel_retail_pc,rel_investment_pc,grp_share_agri,grp_share_manuf,grp_share_trade,birth_rate,n_region_years,regions
+"Agrarian, high poverty",55.6,86.8,90.0,38.9,8.2,57.4,78.7,22.5,4.3,16.2,24.3,33,"BAT, JAL, NAR"
+"Agrarian, low output, lower poverty",49.5,70.4,96.8,22.7,4.1,57.1,35.3,36.5,4.3,21.1,25.8,23,"BAT, OSO, TAL"
+"Agro-industrial, higher output",95.6,85.6,100.3,24.1,5.6,95.8,90.1,22.4,23.7,16.3,21.9,16,"CHU, TAL"
