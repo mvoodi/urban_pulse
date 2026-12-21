@@ -1,0 +1,10 @@
+region_code,region,year,poverty_rate,forecast_year,forecast_model,forecast_persistence,interval80_low,interval80_high,model
+BAT,Batken oblast,2024,44.01,2025,41.23,44.01,31.8,50.66,Random Forest
+BIS,Bishkek city,2024,23.4,2025,19.65,23.4,10.22,29.08,Random Forest
+CHU,Chui oblast,2024,21.7,2025,19.2,21.7,9.77,28.63,Random Forest
+ISS,Issyk-Kul oblast,2024,28.34,2025,26.81,28.34,17.38,36.24,Random Forest
+JAL,Jalal-Abad oblast,2024,32.92,2025,29.54,32.92,20.11,38.97,Random Forest
+NAR,Naryn oblast,2024,35.97,2025,32.99,35.97,23.56,42.42,Random Forest
+OSC,Osh city,2024,7.63,2025,5.46,7.63,0.0,14.89,Random Forest
+OSO,Osh oblast,2024,19.83,2025,18.4,19.83,8.97,27.83,Random Forest
+TAL,Talas oblast,2024,19.92,2025,17.95,19.92,8.52,27.38,Random Forest

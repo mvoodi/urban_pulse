@@ -1,0 +1,10 @@
+family,config,feature_set,val_balanced_accuracy
+Logistic Regression,C=0.1,core,0.54
+Logistic Regression,C=1,core,0.585
+Random Forest,min_leaf=3,core,0.401
+Logistic Regression,C=0.1,regional,0.432
+Logistic Regression,C=1,regional,0.509
+Random Forest,min_leaf=3,regional,0.568
+Logistic Regression,C=0.1,full,0.415
+Logistic Regression,C=1,full,0.415
+Random Forest,min_leaf=3,full,0.597

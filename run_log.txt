@@ -1,0 +1,251 @@
+
+=== 01_collect.py ===
+NSC dynamic series (Excel)
+  cached nsc_xlsx\341.xlsx
+  cached nsc_xlsx\378.xls
+  cached nsc_xlsx\384.xls
+  cached nsc_xlsx\396.xls
+  cached nsc_xlsx\446.xlsx
+  cached nsc_xlsx\451.xls
+  cached nsc_xlsx\457.xls
+  cached nsc_xlsx\729.xlsx
+  cached nsc_xlsx\743.xlsx
+  cached nsc_xlsx\744.xlsx
+  cached nsc_xlsx\799.xlsx
+  cached nsc_xlsx\807.xlsx
+  cached nsc_xlsx\821.xls
+  cached nsc_xlsx\934.xlsx
+  cached nsc_xlsx\1115.xlsx
+  cached nsc_xlsx\1151.xls
+  cached nsc_xlsx\1156.xls
+  cached nsc_xlsx\1228.xlsx
+  cached nsc_xlsx\1293.xlsx
+  cached nsc_xlsx\1294.xls
+NSC Open Data API (JSON)
+  cached nsc_opendata\120.json
+  cached nsc_opendata\28.json
+  cached nsc_opendata\5766.json
+World Bank API (JSON)
+  cached worldbank\BX.TRF.PWKR.DT.GD.ZS.json
+  cached worldbank\FP.CPI.TOTL.ZG.json
+  cached worldbank\PA.NUS.FCRF.json
+  cached worldbank\NY.GDP.MKTP.KD.ZG.json
+geoBoundaries (GeoJSON)
+  cached geo\kgz_adm1.geojson
+manifest: 28 files -> C:\Users\rdp\unikk\datamining_final_project\data\raw\manifest.csv
+--- 01_collect.py done in 1s
+
+=== 02_clean.py ===
+regional_long: 8,193 rows, 43 indicators, years 1990-2026
+national_long: 103 rows
+       step                                                                                      detail  rows_affected
+0     parse                       GRP sector shares computed as sector / total GRP * 100 for 10 sectors            NaN
+1     parse                                                   NSC Excel: 30 indicators, 6336 raw values            NaN
+2     clean  Osh city values before 2013 set to NaN (city was part of Osh oblast; tables show 0 or '-')          274.0
+3     clean                                                       dropped empty cells ('-', '…', blank)          315.0
+4  validate                      Excel vs JSON: 100 pairs, max abs diff 0.050, pairs with diff > 0.1: 0          100.0
+5    derive                                12 derived indicators (per capita, ratios, real wage growth)         2122.0
+6  validate                                          poverty_rate: min 3.28, max 58.30 (expected 0-100)            NaN
+7  validate                                     unemployment_rate: min 0.90, max 13.10 (expected 0-100)            NaN
+8  validate                                  electricity_access: min 46.90, max 100.00 (expected 0-100)            NaN
+9  validate                                                negative values outside growth indicators: 0            0.0
+--- 02_clean.py done in 6s
+
+=== 03_load_db.py ===
+dim_source           5 rows
+dim_region          10 rows
+dim_indicator       47 rows
+fact_regional     8193 rows
+fact_national      103 rows
+raw_file            28 rows
+database: C:\Users\rdp\unikk\datamining_final_project\db\urbanpulse.db
+schema picture: C:\Users\rdp\unikk\datamining_final_project\reports\figures\db_schema.png
+--- 03_load_db.py done in 6s
+
+=== 04_sql_queries.py ===
+q1_poverty_ranking_2024: 9 rows
+q2_poverty_change_lag: 45 rows
+q3_wage_gap: 12 rows
+q4_grp_vs_poverty_2024: 9 rows
+q5_economy_structure: 9 rows
+q6_poverty_and_remittances: 12 rows
+q7_real_wage_growth_avg: 9 rows
+q8_data_coverage: 43 rows
+q9_provenance: 28 rows
+saved reports/sql_results.md
+--- 04_sql_queries.py done in 4s
+
+=== 05_eda.py ===
+  saved eda_01_poverty_trends.png
+  saved eda_02_poverty_heatmap.png
+  saved eda_03_inequality.png
+  saved eda_04_correlation.png
+  saved eda_05_grp_vs_poverty.png
+  saved eda_06_grp_structure_2024.png
+  saved eda_07_distributions.png
+  saved eda_08_national_context.png
+  saved eda_09_population_break.png
+                           mean      std      min       max  missing
+poverty_rate              28.84    10.01     7.63     53.86        0
+grp_per_capita           108.00    88.63    25.30    568.70        0
+avg_wage               17975.63  8223.22  7746.50  44074.00        0
+wage_to_national          91.98    21.51    62.74    156.09        0
+income_ratio              96.97    11.84    74.47    139.26        0
+unemployment_rate          6.09     2.81     0.90     12.70        0
+investment_per_capita     22.69    16.58     3.48     84.61        0
+retail_per_capita         66.77    53.06    17.55    312.45        0
+industry_per_capita       45.40    54.63     2.87    269.78        0
+fdi_per_capita           129.11   156.06     0.07    785.12        2
+housing_m2_per_1000      192.10   110.38    73.59    699.43        0
+crimes_per_10k            49.51    39.45    15.09    194.49        0
+birth_rate                24.33     4.92    11.24     42.57        0
+natural_increase          18.81     5.13     7.24     37.47        0
+grp_share_agri            19.30    13.36     0.11     53.78        0
+grp_share_manuf           13.11    18.10     0.69     65.19        0
+grp_share_trade           17.83     7.51     3.34     40.47        0
+grp_share_mining           1.77     2.71     0.00     13.50        0
+real_wage_growth           4.26     9.60   -13.25     43.89        1
+
+regional dispersion by year:
+       grp_cv  wage_cv  poverty_sd
+year                             
+2013   0.641    0.248      11.886
+2014   0.607    0.262       9.751
+2015   0.572    0.255       8.537
+2016   0.618    0.256       9.090
+2017   0.622    0.273       8.903
+2018   0.716    0.259       8.471
+2019   0.735    0.244       7.301
+2020   0.694    0.257       9.739
+2021   0.688    0.304       7.629
+2022   0.667    0.193      10.437
+2023   0.758    0.182      10.294
+2024   0.739    0.197      10.694
+
+population jumps > 5%:
+ region_code  year  population
+        CHU  2024       -10.4
+        BIS  2024        13.1
+        OSC  2024        28.2
+--- 05_eda.py done in 16s
+
+=== 06_clustering.py ===
+ k  inertia  silhouette  davies_bouldin  calinski_harabasz
+ 2  824.695       0.351           1.223             46.696
+ 3  659.847       0.365           1.165             42.022
+ 4  535.112       0.389           0.940             42.297
+ 5  414.176       0.349           1.113             48.110
+ 6  338.972       0.364           1.056             51.096
+ 7  303.998       0.337           1.147             48.950
+                                       method  silhouette  davies_bouldin  calinski_harabasz
+ Baseline: GRP per capita terciles (3 groups)       0.115           2.189             24.328
+Baseline: GRP per capita quantiles (4 groups)       0.126           2.123             21.747
+                                K-Means (k=4)       0.389           0.940             42.297
+                      Ward hierarchical (k=4)       0.389           0.940             42.297
+{
+ "kmeans_bootstrap_ari_mean": 0.566051292337737,
+ "kmeans_bootstrap_ari_std": 0.21509340497492982,
+ "ari_kmeans_vs_ward": 1.0,
+ "ari_kmeans_vs_baseline_quantiles": 0.24173842716889074
+}
+                                      rel_grp_pc  rel_wage  income_ratio  poverty_rate  unemployment_rate  rel_retail_pc  rel_investment_pc  grp_share_agri  grp_share_manuf  grp_share_trade  birth_rate  n_region_years
+cluster_name                                                                                                                                                                                                             
+Agrarian oblasts                            62.6      81.3          94.5          30.4                6.3           65.8               67.4            26.9              8.6             17.8        24.3              72
+Capital: service metropolis                241.7     121.2         116.7          21.5                6.2          237.5              202.7             0.2              5.0             16.8        22.7              12
+Industrial (gold processing) economy       149.9     133.8         102.8          28.8                7.5           62.1              217.5            10.9             58.9              4.7        20.6              12
+Regional trade city                        113.2      85.1          86.4          26.5                3.1          189.2               84.9             1.1              2.6             32.2        30.0              12
+ k  silhouette  davies_bouldin  calinski_harabasz
+ 2       0.264           1.516             27.470
+ 3       0.299           1.271             29.510
+ 4       0.323           1.153             28.232
+ 5       0.335           1.127             28.602
+                                               method  silhouette  davies_bouldin  calinski_harabasz
+Stage 2 baseline: GRP per capita quantiles (3 groups)       0.212           1.607             18.822
+                                Stage 2 K-Means (k=3)       0.299           1.271             29.510
+                                     rel_grp_pc  rel_wage  income_ratio  poverty_rate  unemployment_rate  rel_retail_pc  rel_investment_pc  grp_share_agri  grp_share_manuf  grp_share_trade  birth_rate  n_region_years        regions
+sub_cluster_name                                                                                                                                                                                                                       
+Agrarian, high poverty                     55.6      86.8          90.0          38.9                8.2           57.4               78.7            22.5              4.3             16.2        24.3              33  BAT, JAL, NAR
+Agrarian, low output, lower poverty        49.5      70.4          96.8          22.7                4.1           57.1               35.3            36.5              4.3             21.1        25.8              23  BAT, OSO, TAL
+Agro-industrial, higher output             95.6      85.6         100.3          24.1                5.6           95.8               90.1            22.4             23.7             16.3        21.9              16       CHU, TAL
+switches: {'BAT': 2, 'CHU': 0, 'JAL': 0, 'NAR': 0, 'OSO': 0, 'TAL': 1}
+year         2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024
+region_code                                                                        
+BIS             3     3     3     3     3     3     3     3     3     3     3     3
+OSC             5     5     5     5     5     5     5     5     5     5     5     5
+CHU             2     2     2     2     2     2     2     2     2     2     2     2
+ISS             4     4     4     4     4     4     4     4     4     4     4     4
+TAL             1     1     1     1     1     1     1     1     2     2     2     2
+OSO             1     1     1     1     1     1     1     1     1     1     1     1
+JAL             0     0     0     0     0     0     0     0     0     0     0     0
+NAR             0     0     0     0     0     0     0     0     0     0     0     0
+BAT             0     0     0     0     0     1     1     1     0     0     0     0
+{0: 'Agrarian, high poverty', 1: 'Agrarian, low output, lower poverty', 2: 'Agro-industrial, higher output', 3: 'Capital: service metropolis', 4: 'Industrial (gold processing) economy', 5: 'Regional trade city'}
+--- 06_clustering.py done in 17s
+
+=== 07_forecast.py ===
+rows with target: 90 (years t=2014-2023), features: 18; validation years [2016, 2017, 2018], test years [2019, 2020, 2021, 2022, 2023, 2024]
+chosen regression configs: {'Ridge': {'config': 'alpha=1', 'feature_set': 'regional'}, 'Random Forest': {'config': 'min_leaf=6', 'feature_set': 'full'}, 'Gradient Boosting': {'config': 'depth=2', 'feature_set': 'full'}}
+            model     type           config   MAE  RMSE   bias  skill_vs_persistence_%  years_better_than_persistence MAE_diff_vs_persistence_CI95
+      Persistence baseline                  4.879 6.417 -0.227                   0.000                              0                 [0.00, 0.00]
+    Random Forest    model  min_leaf=6 full 5.165 7.044 -1.999                  -5.860                              3                [-0.34, 0.90]
+Gradient Boosting    model     depth=2 full 5.287 7.342 -2.936                  -8.365                              2                [-0.41, 1.24]
+   Mean reversion    model                  5.289 6.962 -0.166                  -8.398                              3                [-0.79, 1.63]
+      Region mean baseline                  5.574 7.534 -0.970                 -14.244                              3                [-0.72, 2.15]
+            Ridge    model alpha=1 regional 6.983 8.814 -1.915                 -43.120                              0                 [1.09, 3.12]
+model      Gradient Boosting  Mean reversion  Persistence  Random Forest  Region mean  Ridge
+test_year                                                                                   
+2019                    3.60            7.00         4.80           3.41         6.33   5.33
+2020                    6.56            4.27         5.24           6.52         4.18   7.49
+2021                   11.79            6.99         8.33          11.83         7.23  12.73
+2022                    3.92            5.95         3.20           3.84         6.66   5.77
+2023                    4.04            4.33         3.72           2.96         5.37   4.52
+2024                    1.82            3.19         3.99           2.43         3.68   6.06
+              model     type  accuracy  balanced_accuracy  F1 (rise)  ROC_AUC
+           Momentum baseline     0.519              0.521      0.500    0.521
+Logistic Regression    model     0.537              0.504      0.286    0.475
+      Random Forest    model     0.500              0.479      0.341    0.439
+     Majority class baseline     0.352              0.388      0.493    0.306 
+share of 'rise' in test: 0.44
+                                                             setup    MAE
+                  Correct: walk-forward, features from year t only  5.165
+         LEAK a) random shuffled 5-fold (future years in training)  4.442
+LEAK b) + unemployment, income ratio, real wage growth of year t+1  5.157
+  Ridge (alpha=1, full features), scaler inside Pipeline - correct 14.188
+       LEAK c) same Ridge, scaler fitted on all years before split  8.784
+top |corr| with target change:
+ gdp_growth         0.472
+poverty_rate       0.324
+remittances_gdp    0.290
+grp_real_growth    0.255
+poverty_lag1       0.240
+         feature  rf_permutation_importance  ridge_coef_std
+ remittances_gdp                      0.745           0.804
+      gdp_growth                      0.670          -2.382
+    poverty_rate                      0.295          -1.434
+  poverty_change                      0.290          -1.220
+  grp_share_agri                      0.229          -0.664
+ grp_real_growth                      0.224          -0.131
+    poverty_lag1                      0.210          -0.518
+real_wage_growth                      0.203          -0.320
+region_code            region  year  poverty_rate  forecast_year  forecast_model  forecast_persistence  interval80_low  interval80_high         model
+        BAT     Batken oblast  2024          44.0           2025            41.2                  44.0            31.8             50.7 Random Forest
+        BIS      Bishkek city  2024          23.4           2025            19.7                  23.4            10.2             29.1 Random Forest
+        CHU       Chui oblast  2024          21.7           2025            19.2                  21.7             9.8             28.6 Random Forest
+        ISS  Issyk-Kul oblast  2024          28.3           2025            26.8                  28.3            17.4             36.2 Random Forest
+        JAL Jalal-Abad oblast  2024          32.9           2025            29.5                  32.9            20.1             39.0 Random Forest
+        NAR      Naryn oblast  2024          36.0           2025            33.0                  36.0            23.6             42.4 Random Forest
+        OSC          Osh city  2024           7.6           2025             5.5                   7.6             0.0             14.9 Random Forest
+        OSO        Osh oblast  2024          19.8           2025            18.4                  19.8             9.0             27.8 Random Forest
+        TAL      Talas oblast  2024          19.9           2025            17.9                  19.9             8.5             27.4 Random Forest
+           family     config feature_set  test_MAE
+    Random Forest min_leaf=3        full     5.120
+    Random Forest min_leaf=3    regional     5.162
+    Random Forest min_leaf=6        full     5.165
+            Ridge  alpha=100        core     5.180
+    Random Forest min_leaf=6        core     5.188
+Gradient Boosting    depth=2    regional     5.201
+    Random Forest min_leaf=6    regional     5.217
+            Ridge  alpha=100    regional     5.233
+--- 07_forecast.py done in 103s
+
+All steps finished. Start the dashboard with:  streamlit run app/app.py

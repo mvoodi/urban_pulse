@@ -1,0 +1,19 @@
+family,config,feature_set,val_MAE
+Ridge,alpha=1,core,6.16
+Ridge,alpha=10,core,6.164
+Ridge,alpha=100,core,6.167
+Random Forest,min_leaf=3,core,6.361
+Random Forest,min_leaf=6,core,6.086
+Gradient Boosting,depth=2,core,7.197
+Ridge,alpha=1,regional,6.058
+Ridge,alpha=10,regional,6.084
+Ridge,alpha=100,regional,6.176
+Random Forest,min_leaf=3,regional,6.452
+Random Forest,min_leaf=6,regional,6.084
+Gradient Boosting,depth=2,regional,6.701
+Ridge,alpha=1,full,10.393
+Ridge,alpha=10,full,9.036
+Ridge,alpha=100,full,6.835
+Random Forest,min_leaf=3,full,6.342
+Random Forest,min_leaf=6,full,5.996
+Gradient Boosting,depth=2,full,6.465

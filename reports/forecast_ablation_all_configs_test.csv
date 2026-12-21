@@ -1,0 +1,19 @@
+family,config,feature_set,test_MAE
+Random Forest,min_leaf=3,full,5.12
+Random Forest,min_leaf=3,regional,5.162
+Random Forest,min_leaf=6,full,5.165
+Ridge,alpha=100,core,5.18
+Random Forest,min_leaf=6,core,5.188
+Gradient Boosting,depth=2,regional,5.201
+Random Forest,min_leaf=6,regional,5.217
+Ridge,alpha=100,regional,5.233
+Random Forest,min_leaf=3,core,5.247
+Gradient Boosting,depth=2,full,5.287
+Ridge,alpha=10,core,5.528
+Ridge,alpha=1,core,6.005
+Gradient Boosting,depth=2,core,6.15
+Ridge,alpha=10,regional,6.159
+Ridge,alpha=1,regional,6.983
+Ridge,alpha=100,full,7.282
+Ridge,alpha=10,full,11.274
+Ridge,alpha=1,full,14.188

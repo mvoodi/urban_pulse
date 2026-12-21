@@ -1,0 +1,7 @@
+model,type,config,MAE,RMSE,bias,skill_vs_persistence_%,years_better_than_persistence,MAE_diff_vs_persistence_CI95
+Persistence,baseline,,4.879,6.417,-0.227,0.0,0,"[0.00, 0.00]"
+Random Forest,model,min_leaf=6 full,5.165,7.044,-1.999,-5.86,3,"[-0.34, 0.90]"
+Gradient Boosting,model,depth=2 full,5.287,7.342,-2.936,-8.365,2,"[-0.41, 1.24]"
+Mean reversion,model,,5.289,6.962,-0.166,-8.398,3,"[-0.79, 1.63]"
+Region mean,baseline,,5.574,7.534,-0.97,-14.244,3,"[-0.72, 2.15]"
+Ridge,model,alpha=1 regional,6.983,8.814,-1.915,-43.12,0,"[1.09, 3.12]"

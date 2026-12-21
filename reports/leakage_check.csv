@@ -1,0 +1,6 @@
+setup,MAE
+"Correct: walk-forward, features from year t only",5.165
+LEAK a) random shuffled 5-fold (future years in training),4.442
+"LEAK b) + unemployment, income ratio, real wage growth of year t+1",5.157
+"Ridge (alpha=1, full features), scaler inside Pipeline - correct",14.188
+"LEAK c) same Ridge, scaler fitted on all years before split",8.784

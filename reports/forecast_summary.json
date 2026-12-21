@@ -1,0 +1,235 @@
+{
+  "n_rows": 90,
+  "features_all": [
+    "poverty_rate",
+    "unemployment_rate",
+    "rel_wage",
+    "income_ratio",
+    "real_wage_growth",
+    "grp_real_growth",
+    "rel_retail_pc",
+    "rel_investment_pc",
+    "grp_share_agri",
+    "grp_share_manuf",
+    "grp_share_mining",
+    "birth_rate",
+    "poverty_lag1",
+    "poverty_change",
+    "log_rel_grp_pc",
+    "remittances_gdp",
+    "inflation_cpi",
+    "gdp_growth"
+  ],
+  "feature_sets": {
+    "core": [
+      "poverty_rate",
+      "poverty_change",
+      "unemployment_rate",
+      "log_rel_grp_pc",
+      "income_ratio",
+      "real_wage_growth",
+      "grp_share_agri"
+    ],
+    "regional": [
+      "poverty_rate",
+      "unemployment_rate",
+      "rel_wage",
+      "income_ratio",
+      "real_wage_growth",
+      "grp_real_growth",
+      "rel_retail_pc",
+      "rel_investment_pc",
+      "grp_share_agri",
+      "grp_share_manuf",
+      "grp_share_mining",
+      "birth_rate",
+      "poverty_lag1",
+      "poverty_change",
+      "log_rel_grp_pc"
+    ],
+    "full": [
+      "poverty_rate",
+      "unemployment_rate",
+      "rel_wage",
+      "income_ratio",
+      "real_wage_growth",
+      "grp_real_growth",
+      "rel_retail_pc",
+      "rel_investment_pc",
+      "grp_share_agri",
+      "grp_share_manuf",
+      "grp_share_mining",
+      "birth_rate",
+      "poverty_lag1",
+      "poverty_change",
+      "log_rel_grp_pc",
+      "remittances_gdp",
+      "inflation_cpi",
+      "gdp_growth"
+    ]
+  },
+  "validation_years": [
+    2016,
+    2017,
+    2018
+  ],
+  "test_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "chosen_regression": {
+    "Ridge": {
+      "config": "alpha=1",
+      "feature_set": "regional"
+    },
+    "Random Forest": {
+      "config": "min_leaf=6",
+      "feature_set": "full"
+    },
+    "Gradient Boosting": {
+      "config": "depth=2",
+      "feature_set": "full"
+    }
+  },
+  "chosen_classification": {
+    "Logistic Regression": {
+      "config": "C=1",
+      "feature_set": "core"
+    },
+    "Random Forest": {
+      "config": "min_leaf=3",
+      "feature_set": "full"
+    }
+  },
+  "best_model": "Random Forest",
+  "regression": [
+    {
+      "model": "Persistence",
+      "type": "baseline",
+      "config": "",
+      "MAE": 4.879,
+      "RMSE": 6.417,
+      "bias": -0.227,
+      "skill_vs_persistence_%": 0.0,
+      "years_better_than_persistence": 0,
+      "MAE_diff_vs_persistence_CI95": "[0.00, 0.00]"
+    },
+    {
+      "model": "Random Forest",
+      "type": "model",
+      "config": "min_leaf=6 full",
+      "MAE": 5.165,
+      "RMSE": 7.044,
+      "bias": -1.999,
+      "skill_vs_persistence_%": -5.86,
+      "years_better_than_persistence": 3,
+      "MAE_diff_vs_persistence_CI95": "[-0.34, 0.90]"
+    },
+    {
+      "model": "Gradient Boosting",
+      "type": "model",
+      "config": "depth=2 full",
+      "MAE": 5.287,
+      "RMSE": 7.342,
+      "bias": -2.936,
+      "skill_vs_persistence_%": -8.365,
+      "years_better_than_persistence": 2,
+      "MAE_diff_vs_persistence_CI95": "[-0.41, 1.24]"
+    },
+    {
+      "model": "Mean reversion",
+      "type": "model",
+      "config": "",
+      "MAE": 5.289,
+      "RMSE": 6.962,
+      "bias": -0.166,
+      "skill_vs_persistence_%": -8.398,
+      "years_better_than_persistence": 3,
+      "MAE_diff_vs_persistence_CI95": "[-0.79, 1.63]"
+    },
+    {
+      "model": "Region mean",
+      "type": "baseline",
+      "config": "",
+      "MAE": 5.574,
+      "RMSE": 7.534,
+      "bias": -0.97,
+      "skill_vs_persistence_%": -14.244,
+      "years_better_than_persistence": 3,
+      "MAE_diff_vs_persistence_CI95": "[-0.72, 2.15]"
+    },
+    {
+      "model": "Ridge",
+      "type": "model",
+      "config": "alpha=1 regional",
+      "MAE": 6.983,
+      "RMSE": 8.814,
+      "bias": -1.915,
+      "skill_vs_persistence_%": -43.12,
+      "years_better_than_persistence": 0,
+      "MAE_diff_vs_persistence_CI95": "[1.09, 3.12]"
+    }
+  ],
+  "classification": [
+    {
+      "model": "Momentum",
+      "type": "baseline",
+      "accuracy": 0.519,
+      "balanced_accuracy": 0.521,
+      "F1 (rise)": 0.5,
+      "ROC_AUC": 0.521
+    },
+    {
+      "model": "Logistic Regression",
+      "type": "model",
+      "accuracy": 0.537,
+      "balanced_accuracy": 0.504,
+      "F1 (rise)": 0.286,
+      "ROC_AUC": 0.475
+    },
+    {
+      "model": "Random Forest",
+      "type": "model",
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.479,
+      "F1 (rise)": 0.341,
+      "ROC_AUC": 0.439
+    },
+    {
+      "model": "Majority class",
+      "type": "baseline",
+      "accuracy": 0.352,
+      "balanced_accuracy": 0.388,
+      "F1 (rise)": 0.493,
+      "ROC_AUC": 0.306
+    }
+  ],
+  "leakage": [
+    {
+      "setup": "Correct: walk-forward, features from year t only",
+      "MAE": 5.165
+    },
+    {
+      "setup": "LEAK a) random shuffled 5-fold (future years in training)",
+      "MAE": 4.442
+    },
+    {
+      "setup": "LEAK b) + unemployment, income ratio, real wage growth of year t+1",
+      "MAE": 5.157
+    },
+    {
+      "setup": "Ridge (alpha=1, full features), scaler inside Pipeline - correct",
+      "MAE": 14.188
+    },
+    {
+      "setup": "LEAK c) same Ridge, scaler fitted on all years before split",
+      "MAE": 8.784
+    }
+  ],
+  "interval80_halfwidth": 9.43,
+  "class_balance_rise_share": 0.444
+}
