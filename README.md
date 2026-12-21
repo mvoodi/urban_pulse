@@ -58,6 +58,11 @@ streamlit run app/app.py
 Шаги можно запускать по отдельности (из папки `src`): `python 02_clean.py` и т. д.
 Базу удобно смотреть в DB Browser for SQLite: `db/urbanpulse.db`.
 
+## Демо
+
+* **Видео (запись экрана дашборда):** [demo/demo.mp4](demo/demo.mp4) — проход по всем вкладкам, ~1:40.
+* **Онлайн-демо:** _ссылка будет добавлена после деплоя на Streamlit Community Cloud_ (главный файл: `app/app.py`).
+
 ## Главные результаты (подробно в [reports/REPORT.md](reports/REPORT.md))
 
 * **База:** 8 193 значения по регионам (43 региональных показателя, 10 территорий) + 103 национальных (4 показателя ВБ); звёздная схема `fact_regional / fact_national + dim_region / dim_indicator / dim_source + raw_file`.
