@@ -1,0 +1,11 @@
+step,detail,rows_affected
+parse,GRP sector shares computed as sector / total GRP * 100 for 10 sectors,
+parse,"NSC Excel: 30 indicators, 6336 raw values",
+clean,Osh city values before 2013 set to NaN (city was part of Osh oblast; tables show 0 or '-'),274.0
+clean,"dropped empty cells ('-', '…', blank)",315.0
+validate,"Excel vs JSON: 100 pairs, max abs diff 0.050, pairs with diff > 0.1: 0",100.0
+derive,"12 derived indicators (per capita, ratios, real wage growth)",2122.0
+validate,"poverty_rate: min 3.28, max 58.30 (expected 0-100)",
+validate,"unemployment_rate: min 0.90, max 13.10 (expected 0-100)",
+validate,"electricity_access: min 46.90, max 100.00 (expected 0-100)",
+validate,negative values outside growth indicators: 0,0.0
