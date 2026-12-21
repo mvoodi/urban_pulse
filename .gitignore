@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# IDE / tool folders
+.claude/
+CLAUDE.md
+.agents/
+.replit
+replit.nix
+.upm/
+.cache/
+.config/
+.local/
+.pythonlibs/
+.vscode/
+.idea/
+node_modules/

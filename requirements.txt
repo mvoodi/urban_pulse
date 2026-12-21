@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+requests
+openpyxl
+xlrd
+scikit-learn>=1.3
+matplotlib
+seaborn
+streamlit>=1.30
+plotly
